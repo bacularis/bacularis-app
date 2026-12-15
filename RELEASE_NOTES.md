@@ -40,6 +40,10 @@ is set to zero, the job is not assessed.
 
 The page is available in the main menu under the name **Overview**.
 
+To learn more about using and interpreting this feature, see
+the [Protection overview](https://bacularis.app/doc/misc/protection-overview.html)
+documentation.
+
 ## Job freshness
 
 On the Jobs page, in the Jobs tab, we have added Bacula job settings. Each job
@@ -61,6 +65,10 @@ freshness limit.
 This is particularly useful for backups, where it helps administrators monitor
 their defined RPO (Recovery Point Objective), but it is not limited to backup
 jobs. Job freshness can be configured for all Bacula job types.
+
+To learn more about configuring and using this feature, see
+the [Job freshness](https://bacularis.app/doc/misc/job-freshness.html)
+documentation.
 
 ## Bacula tags
 
