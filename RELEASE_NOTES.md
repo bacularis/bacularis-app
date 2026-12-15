@@ -232,6 +232,11 @@ Users communicating with the Bacularis API through OAuth2 who have explicitly
 defined scope lists need to include the ``tags`` scope if they want to use Bacula
 tags in the Bacularis web interface.
 
+### 7. Console page access
+
+Access to the web console is now controlled by the ``ConsoleView`` page permission.
+Administrators using custom roles should review which users have access to this page.
+
 ## Other changes
 
 Thanks to a report from our community member floyd, we were able to add the
